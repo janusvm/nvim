@@ -9,6 +9,7 @@ vim.g.snacks_animate = false
 if vim.g.neovide then
   local fonts = {
     "Iosevka Nova:h13",
+    "Iosevka Nerd Font:h13",
     "JetBrainsMono Nerd Font:h12",
   }
   vim.opt.guifont = fonts[2]
